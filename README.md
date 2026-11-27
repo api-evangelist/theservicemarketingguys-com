@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-theservicemarketingguys-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+The Service Marketing Guys provides custom marketing and software solutions for home service companies and repair shops. Their platform offers advanced technology and direct access to the people behind the service, aiming to help businesses grow through tailored marketing strategies and integrated software tools.
 
 **Areas:** Marketing · Home Services · Service Business Software
 
 ## The Service Marketing Guys on APIs.io
 
 Everything profiled for The Service Marketing Guys is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/theservicemarketingguys-com/](https://apis.io/providers/theservicemarketingguys-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Service Marketing API](https://apis.io/apis/theservicemarketingguys-com/service-marketing-api/) — API for The Service Marketing Guys platform, as described on the Pricing page.
 
 ### Published properties
 
@@ -100,7 +104,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.4** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 15.2** — emerging · rubric 0.27.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
@@ -109,9 +113,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 40.9 |
+| Access clarity | 50.5 |
 
-**Agent readiness 16.7** — agent-aware
+**Agent readiness 15.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,7 +131,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -137,11 +141,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/theservicemarketingguys-com/](https://apis.io/providers/theservicemarketingguys-com/).
 
